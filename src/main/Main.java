@@ -3,14 +3,16 @@ package main;
 public class Main {
     public static void main(String[] args) {
 
-        Producto pizza = new PlatoPrincipal("Pizza Fugazzeta", 1200.0);
-        Producto pasta = new PlatoPrincipal("Sorrentinos", 1500.0);
-        Producto agua = new Bebida("Agua Mineral", 300.0);
-        Producto vino = new Bebida("Vino Tinto", 800.0);
-        Producto gaseosa = new Bebida("Gaseosa", 400.0);
+        Producto pizza = new PlatoPrincipal("Pizza Fugazzeta", 12000.0);
+        Producto pasta = new PlatoPrincipal("Sorrentinos", 15000.0);
+        Producto agua = new Bebida("Agua Mineral", 3000.0);
+        Producto vino = new Bebida("Vino Tinto", 8000.0);
+        Producto gaseosa = new Bebida("Gaseosa", 4000.0);
 
         Mesa mesa1 = new Mesa("Mesa 1", 4);
         Pedido pedidoMesa1 = new Pedido();
+
+        mesa1.asignarPedido(pedidoMesa1);
 
         pedidoMesa1.agregarProducto(pizza);
         pedidoMesa1.agregarProducto(pasta);
