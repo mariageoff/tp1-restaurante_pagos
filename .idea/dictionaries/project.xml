@@ -3,10 +3,13 @@
     <words>
       <w>Bebida</w>
       <w>Bebidas</w>
+      <w>Confirmado</w>
       <w>Cuenta</w>
+      <w>Modificar</w>
       <w>Pedido</w>
       <w>Platos</w>
       <w>Producto</w>
+      <w>Puede</w>
       <w>Tarjeta</w>
       <w>Tinto</w>
       <w>agua</w>
@@ -25,6 +28,8 @@
       <w>pedido</w>
       <w>platos</w>
       <w>precio</w>
+      <w>propina</w>
+      <w>sobre</w>
       <w>tarjeta</w>
       <w>tener</w>
       <w>validar</w>
